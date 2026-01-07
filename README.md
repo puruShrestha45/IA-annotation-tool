@@ -2,6 +2,9 @@
 
 This project provides a professional annotation studio for human review, correction, and verification of AI-evaluated interview datasets.
 
+## Data Source
+The dataset for this tool can be accessed here: [Google Drive Data Link](https://drive.google.com/drive/folders/1AdsTnO2PpG6lQ6oB5bDVo0YsUjlfcWmV?usp=drive_link)
+
 ## Getting Started
 
 ### Prerequisites
